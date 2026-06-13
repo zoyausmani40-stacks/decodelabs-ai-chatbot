@@ -1,0 +1,1 @@
+A rule-based chatbot built using HTML, CSS, and Vanilla JavaScript. Instead of relying on machine learning or neural networks, NexBot uses explicit if-else logic and keyword matching to simulate conversation. This project is the foundation phase—mastering control flow and programmatic decision-making before moving on to systems that learn on their own.
